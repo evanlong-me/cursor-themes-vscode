@@ -2,7 +2,7 @@
   "name": "cursor-themes",
   "displayName": "Cursor Themes for VS Code",
   "description": "The Cursor editor's signature color themes for VS Code — Cursor Dark, Cursor Light, Cursor Dark Midnight, Cursor Dark High Contrast, and Cursor Light Colorblind. Workbench, terminal, and syntax colors matched to the real thing.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "publisher": "evanlong",
   "icon": "icon.png",
   "keywords": [
