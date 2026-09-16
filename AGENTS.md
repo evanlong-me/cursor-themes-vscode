@@ -57,6 +57,7 @@ Releases are cut by pushing a `v*` tag; `.github/workflows/publish.yml` handles 
 
 - Theme JSON stays minified single-line (faithful to the Cursor.app extraction); do not reformat.
 - The themes are a faithful recreation of Cursor's colors — changes should come from re-syncing against a new Cursor.app release, not from ad-hoc color tweaks.
+- Known upstream extraction artifacts in Cursor.app itself (fixed locally in `cursor-dark-hc-color-theme.json`, a re-sync would reintroduce them): a leading comma in one `tokenColors` scope string and a leading space in one scope array element. Cosmetic only; VS Code tolerates both.
 - Commit history shows the pattern: small, single-purpose commits, often ending with `bump <version>` when a release is included.
 - Documentation and comments are in English.
 - The extension targets `engines.vscode: "*"` — avoid using theme keys that require a recent VS Code version.
